@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Superar la dificultad con la R en adultos | Logopedia Práctica</title>
+  <meta name="description" content="Capítulo 1 de Logopedia Práctica: entiende por qué cuesta pronunciar la R fuerte en adultos y practica con una ruta de terapia, cuatro ejercicios guiados y un temporizador de 15 minutos.">
+  <meta name="theme-color" content="#f5f4ee">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231F5C55'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' font-weight='700' text-anchor='middle' fill='%23F7F5EF'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- Iconos SVG reutilizables -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-brand" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="13" fill="currentColor"/>
+      <rect x="9.5" y="17" width="3.6" height="9" rx="1.8" fill="#FFFFFF"/>
+      <rect x="15.8" y="11" width="3.6" height="18" rx="1.8" fill="#FFFFFF"/>
+      <rect x="22.1" y="14" width="3.6" height="13" rx="1.8" fill="#FFFFFF"/>
+      <rect x="28.4" y="19" width="3.6" height="6" rx="1.8" fill="#BFE3D1"/>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5.5" width="3.5" height="13" rx="1" fill="currentColor" stroke="none"/><rect x="13.5" y="5.5" width="3.5" height="13" rx="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 5v4.5H9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M11 6H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M11 3.5l1.8 4.8 4.8 1.8-4.8 1.8L11 16.7l-1.8-4.8-4.8-1.8 4.8-1.8L11 3.5z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="6.5" rx="1.5"/><rect x="17" y="13" width="4" height="6.5" rx="1.5"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="10.5" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3M9 21h6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3.5l7 2.8v5.3c0 4.2-2.8 7.3-7 8.9-4.2-1.6-7-4.7-7-8.9V6.3l7-2.8z"/><path d="M9 12l2.2 2.2L15.2 10"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/></symbol>
+    <symbol id="i-wind" viewBox="0 0 24 24"><path d="M3 8.5h10.5a2.75 2.75 0 1 0-2.75-2.75M3 12.5h15.5a2.75 2.75 0 1 1-2.75 2.75M3 16.5h7.5a2.5 2.5 0 1 1-2.5 2.5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h7M15 7h5M4 12h2M10 12h10M4 17h3M11 17h9"/><circle cx="13" cy="7" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-vibration" viewBox="0 0 24 24"><path d="M4 9v6M8 6v12M12 4v16M16 6v12M20 9v6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H11l-5 4v-4.2A2 2 0 0 1 4 14V6.5z"/><path d="M8.5 9h7M8.5 12.5H13"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10.5 5 8.2 4.5 4 5v13c4.2-.5 6.5 0 8 1.5 1.5-1.5 3.8-2 8-1.5V5c-4.2-.5-6.5 0-8 1.5zM12 6.5v13"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M17 3.5l3 3-3 3"/><path d="M4 11.5V10a3.5 3.5 0 0 1 3.5-3.5H20"/><path d="M7 20.5l-3-3 3-3"/><path d="M20 12.5V14a3.5 3.5 0 0 1-3.5 3.5H4"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Logopedia Práctica, volver al inicio">
+        <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+        <span class="brand-text">
+          <span class="brand-name">Logopedia <em>Práctica</em></span>
+          <span class="brand-tagline">Cuaderno de ejercicios</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <ul role="list">
+          <li><a href="#introduccion">Introducción</a></li>
+          <li><a href="#diagnostico">Diagnóstico</a></li>
+          <li><a href="#ruta">Ruta</a></li>
+          <li><a href="#ejercicios">Ejercicios</a></li>
+          <li><a href="#consejos">Consejos</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--small header-cta" href="#practica">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+        Practicar 15 min
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menú de navegación">
+        <span class="nav-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegación móvil" hidden>
+      <ul role="list">
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#diagnostico">Diagnóstico</a></li>
+        <li><a href="#ruta">Ruta de terapia</a></li>
+        <li><a href="#ejercicios">Ejercicios prácticos</a></li>
+        <li><a href="#consejos">Consejos clave</a></li>
+      </ul>
+      <a class="btn btn--primary" href="#practica">
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+        Practicar 15 minutos
+      </a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada del capítulo -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-index">Capítulo 01</span> Pronunciación</p>
+          <h1 id="hero-title">Superar la dificultad con la <em>R</em> en adultos</h1>
+          <p class="hero-lead">¿Te cuesta decir «perro» o «carro» y sientes que ya se te pasó el turno? La R es el sonido más complejo del español, pero se puede reeducar a cualquier edad. Aquí tienes por qué cuesta y cómo trabajarla paso a paso.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--large" href="#ejercicios">
+              Ver los ejercicios
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn--ghost btn--large" href="#practica">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+              Empezar 15 min
+            </a>
+          </div>
+
+          <dl class="hero-facts" aria-label="Claves del capítulo">
+            <div class="fact">
+              <dt>2 sonidos</dt>
+              <dd>La R suave y la R fuerte no se producen igual.</dd>
+            </div>
+            <div class="fact">
+              <dt>4 fases</dt>
+              <dd>De la conciencia articulatoria a la conversación.</dd>
+            </div>
+            <div class="fact">
+              <dt>15 min al día</dt>
+              <dd>La constancia importa más que la intensidad.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="vibration-card">
+            <div class="vibration-top">
+              <span class="vibration-chip">/r/ · vibrante múltiple</span>
+              <span class="vibration-live">En vibración</span>
+            </div>
+            <div class="vibration-stage">
+              <svg class="stage-rings" viewBox="0 0 300 230" aria-hidden="true">
+                <circle cx="150" cy="115" r="54"></circle>
+                <circle cx="150" cy="115" r="86"></circle>
+                <circle cx="150" cy="115" r="118"></circle>
+              </svg>
+              <span class="vibration-letter-ghost">R</span>
+              <span class="vibration-letter">R</span>
+            </div>
+            <div class="vibration-wave">
+              <span class="wave-bar" style="--h: 18%; --d: 0s;"></span>
+              <span class="wave-bar" style="--h: 34%; --d: .08s;"></span>
+              <span class="wave-bar" style="--h: 52%; --d: .16s;"></span>
+              <span class="wave-bar" style="--h: 78%; --d: .05s;"></span>
+              <span class="wave-bar" style="--h: 96%; --d: .2s;"></span>
+              <span class="wave-bar" style="--h: 70%; --d: .12s;"></span>
+              <span class="wave-bar" style="--h: 88%; --d: .03s;"></span>
+              <span class="wave-bar" style="--h: 60%; --d: .17s;"></span>
+              <span class="wave-bar" style="--h: 42%; --d: .09s;"></span>
+              <span class="wave-bar" style="--h: 64%; --d: .22s;"></span>
+              <span class="wave-bar" style="--h: 90%; --d: .14s;"></span>
+              <span class="wave-bar" style="--h: 100%; --d: .06s;"></span>
+              <span class="wave-bar" style="--h: 76%; --d: .19s;"></span>
+              <span class="wave-bar" style="--h: 54%; --d: .1s;"></span>
+              <span class="wave-bar" style="--h: 84%; --d: .02s;"></span>
+              <span class="wave-bar" style="--h: 62%; --d: .15s;"></span>
+              <span class="wave-bar" style="--h: 40%; --d: .07s;"></span>
+              <span class="wave-bar" style="--h: 72%; --d: .21s;"></span>
+              <span class="wave-bar" style="--h: 94%; --d: .11s;"></span>
+              <span class="wave-bar" style="--h: 66%; --d: .04s;"></span>
+              <span class="wave-bar" style="--h: 46%; --d: .18s;"></span>
+              <span class="wave-bar" style="--h: 58%; --d: .13s;"></span>
+              <span class="wave-bar" style="--h: 36%; --d: .01s;"></span>
+              <span class="wave-bar" style="--h: 24%; --d: .23s;"></span>
+              <span class="wave-bar" style="--h: 18%; --d: .1s;"></span>
+            </div>
+            <div class="vibration-words">
+              <span>pe<strong>rr</strong>o</span>
+              <span>ca<strong>rr</strong>o</span>
+              <span><strong>R</strong>osa</span>
+              <span>En<strong>r</strong>ique</span>
+            </div>
+          </div>
+
+          <div class="floating-card floating-card--note">
+            <span class="float-icon">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sparkle"></use></svg>
+            </span>
+            <p><strong>La lengua es un músculo:</strong> se entrena a cualquier edad.</p>
+          </div>
+
+          <div class="floating-card floating-card--time">
+            <span class="time-badge">15<small>min</small></span>
+            <span>al día<small>constancia &gt; intensidad</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Introducción -->
+    <section class="section intro" id="introduccion" aria-labelledby="intro-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-header-main">
+            <p class="eyebrow"><span class="eyebrow-index">01</span> Entender el problema</p>
+            <h2 id="intro-title">¿Qué es el rotacismo y por qué cuesta tanto la <em>R</em>?</h2>
+          </div>
+          <p class="section-lead">El rotacismo es la dificultad persistente para articular el fonema /r/ en cualquiera de sus variantes. No es pereza ni falta de capacidad: es un patrón motor que la lengua aprendió y repite.</p>
+        </header>
+
+        <div class="intro-grid">
+          <div class="intro-copy">
+            <p>La R fuerte exige que la punta de la lengua vibre rápidamente contra los <strong>alvéolos</strong>, esa pequeña zona rugosa situada justo detrás de los dientes superiores. Para lograrlo, el cerebro tiene que coordinar tres cosas a la vez: dónde se coloca la lengua, con qué fuerza sale el aire y cuánta tensión muscular sostiene el movimiento.</p>
+            <p>Cuando esa coordinación no se aprende o se automatiza mal, la R se sustituye por otro sonido, se omite o suena distorsionada. Es el último sonido que suelen dominar los niños y uno de los que más adultos arrastran sin haber recibido nunca tratamiento.</p>
+
+            <div class="manifestations">
+              <p class="mini-label">Así puede aparecer</p>
+              <ul class="manifestation-list" role="list">
+                <li>
+                  <strong>Sustitución</strong>
+                  <span>«cado» por «caro» o «lata» por «rata».</span>
+                </li>
+                <li>
+                  <strong>Omisión</strong>
+                  <span>El sonido desaparece: «cao» por «caro».</span>
+                </li>
+                <li>
+                  <strong>Distorsión</strong>
+                  <span>Suena, pero de forma gutural o «francesa».</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="coordination-card" role="group" aria-labelledby="coordination-title">
+            <div class="coordination-head">
+              <h3 id="coordination-title">Lo que ocurre en la boca</h3>
+              <span class="coordination-pill">3 claves</span>
+            </div>
+            <ol class="factor-list" role="list">
+              <li class="factor">
+                <span class="factor-icon factor-icon--blue" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-target"></use></svg>
+                </span>
+                <div>
+                  <h4>Posición</h4>
+                  <p>La punta de la lengua se eleva hacia los alvéolos y el cuerpo adopta una forma que deja pasar el aire.</p>
+                </div>
+              </li>
+              <li class="factor">
+                <span class="factor-icon factor-icon--green" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-wind"></use></svg>
+                </span>
+                <div>
+                  <h4>Aire</h4>
+                  <p>Una corriente constante y controlada empuja la punta hacia abajo y la hace rebotar.</p>
+                </div>
+              </li>
+              <li class="factor">
+                <span class="factor-icon factor-icon--teal" aria-hidden="true">
+                  <svg class="icon" focusable="false"><use href="#i-sliders"></use></svg>
+                </span>
+                <div>
+                  <h4>Fuerza muscular</h4>
+                  <p>La tensión justa: demasiada fuerza bloquea la vibración; muy poca impide el rebote.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="coordination-quote">«La R fuerte no se fuerza: se coordina.»</p>
+          </div>
+        </div>
+
+        <div class="adult-banner">
+          <span class="adult-banner-icon" aria-hidden="true">
+            <svg class="icon" focusable="false"><use href="#i-sparkle"></use></svg>
+          </span>
+          <div>
+            <h3>La buena noticia: nunca es tarde para reeducar la R</h3>
+            <p>En adultos, el tratamiento es igual de viable. Entiendes mejor las instrucciones y puedes practicar solo; el reto está en desautomatizar un hábito de años y llevar la R nueva a la conversación cotidiana. La lengua es un músculo y responde al entrenamiento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Diagnóstico y causas -->
+    <section class="section section--white diagnosis" id="diagnostico" aria-labelledby="diagnosis-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-header-main">
+            <p class="eyebrow"><span class="eyebrow-index">02</span> Diagnóstico y causas</p>
+            <h2 id="diagnosis-title">No todas las <em>R</em> son iguales</h2>
+          </div>
+          <p class="section-lead">Antes de practicar conviene saber qué R te cuesta. La R suave y la R fuerte son dos sonidos distintos, aunque se escriban con la misma letra. Identificar cuál falla y por qué es el primer paso de cualquier plan.</p>
+        </header>
+
+        <div class="r-compare">
+          <article class="r-card r-card--soft" aria-labelledby="r-soft-title">
+            <header class="r-card-head">
+              <span class="r-tag">R suave</span>
+              <span class="r-ipa">/ɾ/</span>
+            </header>
+            <div class="r-pulse r-pulse--soft" aria-hidden="true">
+              <svg viewBox="0 0 180 44" focusable="false">
+                <path d="M2 24H58C68 24 72 8 82 8C92 8 96 24 106 24H178"></path>
+              </svg>
+            </div>
+            <h3 id="r-soft-title">Un solo toque</h3>
+            <p>La punta de la lengua toca los alvéolos una vez, de forma muy breve. No necesita vibración prolongada y, de hecho, apretar demasiado puede impedir ese movimiento rápido.</p>
+            <div class="word-chips" role="group" aria-label="Ejemplos con R suave">
+              <span class="word-chip">pero</span>
+              <span class="word-chip">caro</span>
+              <span class="word-chip">arena</span>
+              <span class="word-chip">mariposa</span>
+              <span class="word-chip">tren</span>
+              <span class="word-chip">brazo</span>
+            </div>
+            <p class="r-foot">También aparece en combinaciones como <strong>tren, brazo, crema</strong> o <strong>fruta</strong>.</p>
+          </article>
+
+          <article class="r-card r-card--strong" aria-labelledby="r-strong-title">
+            <header class="r-card-head">
+              <span class="r-tag">R fuerte</span>
+              <span class="r-ipa">/r/</span>
+            </header>
+            <div class="r-pulse r-pulse--strong" aria-hidden="true">
+              <svg viewBox="0 0 180 44" focusable="false">
+                <path d="M2 24H28C34 24 35 8 41 8C47 8 48 38 54 38C60 38 61 8 67 8C73 8 74 38 80 38C86 38 87 8 93 8C99 8 100 38 106 38C112 38 113 24 121 24H178"></path>
+              </svg>
+            </div>
+            <h3 id="r-strong-title">Varios contactos rápidos</h3>
+            <p>La punta vibra repetidamente contra los alvéolos gracias al aire. No es una cuestión de volumen: es coordinación. La lengua no sube y baja sola a toda velocidad; el flujo de aire la hace oscilar.</p>
+            <div class="word-chips" role="group" aria-label="Ejemplos con R fuerte">
+              <span class="word-chip">perro</span>
+              <span class="word-chip">carro</span>
+              <span class="word-chip">ratón</span>
+              <span class="word-chip">rosa</span>
+              <span class="word-chip">Enrique</span>
+              <span class="word-chip">alrededor</span>
+            </div>
+            <p class="r-foot">Se escribe <strong>rr</strong> entre vocales, pero también con una sola <strong>r</strong> al inicio o después de consonante.</p>
+          </article>
+        </div>
+
+        <div class="minimal-pairs">
+          <div class="minimal-pairs-head">
+            <p class="mini-label">Pares mínimos</p>
+            <h3>Un sonido lo cambia todo</h3>
+            <p>Léelos en voz alta, primero uno y luego el otro. Si puedes, grábalos y escucha: ¿se oye la diferencia entre ambos? Entrenar el oído es parte del trabajo.</p>
+            <div class="pair-legend" aria-hidden="true">
+              <span><i class="legend-dot legend-dot--soft"></i>R suave</span>
+              <span><i class="legend-dot legend-dot--strong"></i>R fuerte</span>
+            </div>
+          </div>
+          <ul class="pair-grid" role="list" aria-label="Parejas de palabras con R suave y R fuerte">
+            <li><span class="pair-word pair-word--soft">pero</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">perro</span></li>
+            <li><span class="pair-word pair-word--soft">caro</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">carro</span></li>
+            <li><span class="pair-word pair-word--soft">coro</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">corro</span></li>
+            <li><span class="pair-word pair-word--soft">cero</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">cerro</span></li>
+            <li><span class="pair-word pair-word--soft">careta</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">carreta</span></li>
+            <li><span class="pair-word pair-word--soft">coral</span><span class="pair-sep" aria-hidden="true">/</span><span class="pair-word pair-word--strong">corral</span></li>
+          </ul>
+        </div>
+
+        <div class="causes">
+          <div class="causes-head">
+            <p class="mini-label">El origen</p>
+            <h3>¿Por qué cuesta la <em>R</em>?</h3>
+            <p>Las causas se agrupan en dos grandes bloques, aunque a veces se combinan. La valoración de un logopeda ayuda a saber cuál predomina en cada persona.</p>
+          </div>
+
+          <div class="cause-grid">
+            <article class="cause-card">
+              <span class="cause-icon cause-icon--blue" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-target"></use></svg>
+              </span>
+              <div>
+                <span class="cause-kicker">Orgánicas</span>
+                <h4>Algo físico limita el movimiento</h4>
+                <p>El ejemplo más citado es el <strong>frenillo lingual corto</strong>, que puede impedir que la punta de la lengua suba lo suficiente. También pueden influir la forma del paladar o la proporción de las estructuras orales. Estas causas requieren valoración profesional y, en algunos casos, derivación al odontólogo o al otorrinolaringólogo.</p>
+              </div>
+            </article>
+
+            <article class="cause-card">
+              <span class="cause-icon cause-icon--green" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-loop"></use></svg>
+              </span>
+              <div>
+                <span class="cause-kicker">Funcionales</span>
+                <h4>Un patrón aprendido</h4>
+                <p>Son las más habituales. No hay un problema estructural: la lengua aprendió una colocación incorrecta y coordina mal el soplo con la articulación. En adultos suele ser un hábito de muchos años. No es pereza ni falta de esfuerzo: es un patrón motor que se puede reeducar.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="diagnosis-notes">
+            <p class="note note--soft">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+              <span><strong>También influyen</strong> una audición que dificulte discriminar el sonido o los modelos de habla del entorno. Son factores que conviene explorar durante la valoración.</span>
+            </p>
+            <p class="note note--alert">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+              <span><strong>Señal de alarma:</strong> si la dificultad aparece de golpe en la edad adulta, sin haber existido antes, consulta cuanto antes con un profesional sanitario. Esta guía trata dificultades persistentes, no cambios súbitos.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Ruta de solución -->
+    <section class="section route" id="ruta" aria-labelledby="route-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-header-main">
+            <p class="eyebrow"><span class="eyebrow-index">03</span> Terapia paso a paso</p>
+            <h2 id="route-title">La ruta: de entender la lengua a hablar <em>sin pensar</em></h2>
+          </div>
+          <p class="section-lead">La terapia avanza de lo simple a lo complejo. Puedes asomarte a la fase siguiente cuando la anterior empiece a salir, pero si el sonido se pierde, vuelve atrás sin frustrarte: forma parte del aprendizaje.</p>
+        </header>
+
+        <ol class="route-grid" role="list">
+          <li class="phase phase--1">
+            <div class="phase-head">
+              <span class="phase-num" aria-hidden="true">01</span>
+              <div>
+                <span class="phase-label">Fase 1</span>
+                <span class="phase-step">La base</span>
+              </div>
+            </div>
+            <h3>Conciencia articulatoria</h3>
+            <p class="phase-goal">Entender qué parte de la lengua interviene y dónde está el punto exacto de contacto.</p>
+            <ul class="phase-list" role="list">
+              <li>Conoce las tres zonas: <strong>punta, cuerpo y raíz</strong>. Para la R fuerte, la protagonista es la punta.</li>
+              <li>Toca los <strong>alvéolos</strong> con la punta: la zona rugosa justo detrás de los incisivos superiores.</li>
+              <li>Mírate al espejo y sube y baja la punta sin mover la mandíbula.</li>
+              <li>Prueba a decir <strong>T</strong> y <strong>D</strong>: la lengua ya aterriza en el lugar exacto; ahora hay que hacerla rebotar.</li>
+            </ul>
+            <p class="phase-signal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span><strong>Para avanzar:</strong> colocas la punta en los alvéolos con facilidad y sin apretar.</span>
+            </p>
+          </li>
+
+          <li class="phase phase--2">
+            <div class="phase-head">
+              <span class="phase-num" aria-hidden="true">02</span>
+              <div>
+                <span class="phase-label">Fase 2</span>
+                <span class="phase-step">Calentamiento</span>
+              </div>
+            </div>
+            <h3>Ejercicios preparatorios (praxias)</h3>
+            <p class="phase-goal">Despertar la movilidad, el tono y el control del soplo antes de buscar la vibración.</p>
+            <ul class="phase-list" role="list">
+              <li><strong>Lengua ancha entre los labios vibrando rápido</strong>, como una pedorreta suave.</li>
+              <li><strong>Desliza la punta por el paladar</strong>, de delante hacia atrás, sin prisa.</li>
+              <li><strong>Saca la lengua y sopla</strong> suavemente por encima de ella.</li>
+              <li>Si te ayudan, añade chasquidos y barridos de los alvéolos para activar la zona.</li>
+            </ul>
+            <div class="evidence-note">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+              <p><strong>Úsalas como calentamiento, no como meta.</strong> Como recuerda Banter Speech &amp; Language, la evidencia actual subraya que el avance con la R viene de practicar el habla directamente. Dedícales 2 o 3 minutos; si notas fatiga o tensión, pásate a las sílabas puente.</p>
+            </div>
+            <p class="phase-signal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span><strong>Para avanzar:</strong> notas la lengua despierta y relajada, sin cansancio ni dolor.</span>
+            </p>
+          </li>
+
+          <li class="phase phase--3">
+            <div class="phase-head">
+              <span class="phase-num" aria-hidden="true">03</span>
+              <div>
+                <span class="phase-label">Fase 3</span>
+                <span class="phase-step">El primer rebote</span>
+              </div>
+            </div>
+            <h3>Producción del sonido</h3>
+            <p class="phase-goal">Encontrar la primera vibración con sonidos que ya colocan la lengua en el punto exacto.</p>
+            <ul class="phase-list" role="list">
+              <li>Empieza con <strong>TR</strong> y <strong>DR</strong>: TRE, TRI, TRA, TRO, TRU; DRE, DRI, DRA, DRO, DRU.</li>
+              <li>La <strong>T</strong> y la <strong>D</strong> llevan la punta a los alvéolos; el aire hace el resto.</li>
+              <li>Repite series cortas, despacio y sin apretar: busca el rebote, no una vibración larga.</li>
+              <li>Cuando aparezca, pásala a la <strong>R aislada</strong> y a sílabas directas: RA, RE, RI, RO, RU.</li>
+            </ul>
+            <p class="phase-signal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span><strong>Para avanzar:</strong> sale una vibración reconocible, aunque todavía sea irregular.</span>
+            </p>
+          </li>
+
+          <li class="phase phase--4">
+            <div class="phase-head">
+              <span class="phase-num" aria-hidden="true">04</span>
+              <div>
+                <span class="phase-label">Fase 4</span>
+                <span class="phase-step">La vida real</span>
+              </div>
+            </div>
+            <h3>Automatización</h3>
+            <p class="phase-goal">Llevar la R nueva al habla cotidiana sin tener que pensar en la lengua.</p>
+            <ul class="phase-list" role="list">
+              <li>Avanza en escalera: <strong>sílabas → palabras → frases → conversación espontánea</strong>.</li>
+              <li>Primero repite la misma sílaba varias veces; después varía palabras y contextos.</li>
+              <li>Grábate y revisa si la R aparece cuando hablas de algo que te importa.</li>
+              <li>Deja la conversación libre para el final: exigirte demasiado pronto frena el avance.</li>
+            </ul>
+            <p class="phase-signal">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span><strong>Para avanzar:</strong> la R sale con comodidad en lecturas y frases; ahora toca soltarla en charlas reales.</span>
+            </p>
+          </li>
+        </ol>
+
+        <p class="route-footnote"><strong>Una expectativa realista:</strong> en adultos, conseguir la primera vibración suele ser cuestión de semanas; automatizarla en la conversación puede llevar más tiempo. Los plazos cambian según el caso y, sobre todo, según la práctica diaria.</p>
+      </div>
+    </section>
+
+    <!-- 04 Ejercicios prácticos -->
+    <section class="section exercises" id="ejercicios" aria-labelledby="exercises-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-header-main">
+            <p class="eyebrow"><span class="eyebrow-index">04</span> Práctica guiada</p>
+            <h2 id="exercises-title">Cuatro ejercicios para <em>hoy</em></h2>
+          </div>
+          <p class="section-lead">Cada tarjeta propone una práctica concreta. Pulsa «Mostrar solución» para ver el paso a paso, las repeticiones y los errores que conviene evitar. Mejor 15 minutos al día que una hora un solo día.</p>
+        </header>
+
+        <div class="exercise-grid">
+          <!-- Ejercicio 1 -->
+          <article class="exercise-card" style="--exercise-accent: #4E88AB;">
+            <header class="exercise-head">
+              <span class="exercise-num">Ejercicio 01</span>
+              <span class="exercise-time">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+                3–4 min
+              </span>
+            </header>
+            <span class="exercise-icon exercise-icon--blue" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-vibration"></use></svg>
+            </span>
+            <h3>Vibración básica</h3>
+            <div class="exercise-prompt">
+              <span class="prompt-label">La instrucción</span>
+              <p>«Coloca la punta de la lengua detrás de los dientes superiores y sopla suavemente para hacerla vibrar».</p>
+            </div>
+            <div class="exercise-actions">
+              <button class="solution-toggle" type="button" id="btn-solucion-1" aria-expanded="false" aria-controls="solucion-1" data-label-closed="Mostrar solución" data-label-open="Ocultar solución">
+                <span class="toggle-text">Mostrar solución</span>
+                <span class="toggle-icon" aria-hidden="true"></span>
+              </button>
+              <span class="exercise-hint">Paso a paso y truco</span>
+            </div>
+            <div class="solution-panel" id="solucion-1" role="region" aria-labelledby="btn-solucion-1" hidden>
+              <p class="solution-title">Paso a paso</p>
+              <ol class="solution-steps">
+                <li><strong>Busca el punto.</strong> Apoya la punta de la lengua en los alvéolos, la zona rugosa justo detrás de los incisivos superiores. No la pegues con fuerza.</li>
+                <li><strong>Relaja y toma aire.</strong> Mantén los labios entreabiertos y la mandíbula suave. Inhala por la nariz.</li>
+                <li><strong>Sopla y deja rebotar.</strong> Exhala de forma constante, como si empañaras un cristal, y observa si la punta vibra. No la muevas tú arriba y abajo.</li>
+                <li><strong>Repite en series cortas.</strong> Haz 5 intentos suaves, descansa unos segundos y completa 3 series.</li>
+              </ol>
+              <div class="solution-tip">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sparkle"></use></svg>
+                <p><strong>Truco:</strong> si no aparece la vibración, no aumentes la fuerza. Prueba el ejercicio 2: las combinaciones TRE y DRA suelen facilitar el primer rebote.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ejercicio 2 -->
+          <article class="exercise-card" style="--exercise-accent: #5F9F81;">
+            <header class="exercise-head">
+              <span class="exercise-num">Ejercicio 02</span>
+              <span class="exercise-time">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+                4–5 min
+              </span>
+            </header>
+            <span class="exercise-icon exercise-icon--green" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-chat"></use></svg>
+            </span>
+            <h3>Con sílabas trabadas</h3>
+            <div class="exercise-prompt">
+              <span class="prompt-label">La instrucción</span>
+              <p>Repite en voz alta, despacio: <strong>TRA-TRE-TRI-TRO-TRU</strong>. Luego: <strong>DRA-DRE-DRI-DRO-DRU</strong>.</p>
+            </div>
+            <div class="exercise-actions">
+              <button class="solution-toggle" type="button" id="btn-solucion-2" aria-expanded="false" aria-controls="solucion-2" data-label-closed="Mostrar solución" data-label-open="Ocultar solución">
+                <span class="toggle-text">Mostrar solución</span>
+                <span class="toggle-icon" aria-hidden="true"></span>
+              </button>
+              <span class="exercise-hint">Paso a paso y truco</span>
+            </div>
+            <div class="solution-panel" id="solucion-2" role="region" aria-labelledby="btn-solucion-2" hidden>
+              <p class="solution-title">Paso a paso</p>
+              <ol class="solution-steps">
+                <li><strong>Elige una sílaba fácil.</strong> Empieza por TRE o DRA y repítela 5 veces seguida, despacio y alargando un poco la vocal: TRE-TRE-TRE-TRE-TRE.</li>
+                <li><strong>Recorre la serie completa.</strong> Haz TRA-TRE-TRI-TRO-TRU y después DRA-DRE-DRI-DRO-DRU, sin correr.</li>
+                <li><strong>Alterna las combinaciones.</strong> Cuando salgan con cierta comodidad, mezcla: TRA-DRA, TRE-DRE, TRI-DRI, TRO-DRO, TRU-DRU.</li>
+                <li><strong>Integra la R.</strong> Prueba ahora RA-RE-RI-RO-RU y nota si la vibración se mantiene.</li>
+              </ol>
+              <div class="solution-tip">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sparkle"></use></svg>
+                <p><strong>Truco:</strong> la T y la D colocan la punta en el punto exacto. Busca un pequeño rebote después de la consonante; al principio no necesita durar más de un instante.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ejercicio 3 -->
+          <article class="exercise-card" style="--exercise-accent: #1F5C55;">
+            <header class="exercise-head">
+              <span class="exercise-num">Ejercicio 03</span>
+              <span class="exercise-time">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+                4–5 min
+              </span>
+            </header>
+            <span class="exercise-icon exercise-icon--teal" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-book"></use></svg>
+            </span>
+            <h3>Palabras con R fuerte</h3>
+            <div class="exercise-prompt">
+              <span class="prompt-label">La instrucción</span>
+              <p>Lee en voz alta estas palabras con R fuerte. Empieza despacio y sube el ritmo cuando salgan con comodidad:</p>
+              <div class="prompt-words" role="group" aria-label="Lista de palabras con R fuerte">
+                <span class="prompt-word">perro</span>
+                <span class="prompt-word">carro</span>
+                <span class="prompt-word">rico</span>
+                <span class="prompt-word">Enrique</span>
+                <span class="prompt-word">ratón</span>
+                <span class="prompt-word">rosa</span>
+                <span class="prompt-word">rueda</span>
+                <span class="prompt-word">torre</span>
+                <span class="prompt-word">tierra</span>
+                <span class="prompt-word">guitarra</span>
+                <span class="prompt-word">sonrisa</span>
+                <span class="prompt-word">alrededor</span>
+              </div>
+            </div>
+            <div class="exercise-actions">
+              <button class="solution-toggle" type="button" id="btn-solucion-3" aria-expanded="false" aria-controls="solucion-3" data-label-closed="Mostrar solución" data-label-open="Ocultar solución">
+                <span class="toggle-text">Mostrar solución</span>
+                <span class="toggle-icon" aria-hidden="true"></span>
+              </button>
+              <span class="exercise-hint">Paso a paso y truco</span>
+            </div>
+            <div class="solution-panel" id="solucion-3" role="region" aria-labelledby="btn-solucion-3" hidden>
+              <p class="solution-title">Paso a paso</p>
+              <ol class="solution-steps">
+                <li><strong>Separa por grupos.</strong> Fíjate en cómo se escribe la R fuerte: doble rr entre vocales (perro, carro, torre, tierra, guitarra), r inicial (rico, ratón, rosa, rueda) o r después de consonante (Enrique, sonrisa, alrededor).</li>
+                <li><strong>Lee cada palabra 3 veces.</strong> Primero muy despacio, notando la vibración; luego a velocidad natural. Si una se resiste, vuelve a la sílaba: PE-RRO, CA-RRO.</li>
+                <li><strong>Construye una frase.</strong> Crea una oración breve con cada palabra: «El perro corre por el parque», «Rosa riega las rosas rojas».</li>
+                <li><strong>Registra tu avance.</strong> Marca las palabras que ya te salen con comodidad y añade una nueva cuando las anteriores estén estables.</li>
+              </ol>
+              <div class="solution-tip">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sparkle"></use></svg>
+                <p><strong>Truco:</strong> no todas las R de una palabra son fuertes. En «Enrique» la R es fuerte; en «caro» o «pera» es suave. Aísla siempre la que quieres practicar.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Ejercicio 4 -->
+          <article class="exercise-card" style="--exercise-accent: #3F5F88;">
+            <header class="exercise-head">
+              <span class="exercise-num">Ejercicio 04</span>
+              <span class="exercise-time">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg>
+                3–4 min
+              </span>
+            </header>
+            <span class="exercise-icon exercise-icon--navy" aria-hidden="true">
+              <svg class="icon" focusable="false"><use href="#i-loop"></use></svg>
+            </span>
+            <h3>Trabalenguas</h3>
+            <div class="exercise-prompt">
+              <span class="prompt-label">La instrucción</span>
+              <p>«Tres tristes tigres tragaban trigo en un trigal». Dilo tres veces, primero muy despacio y después a velocidad natural.</p>
+            </div>
+            <div class="exercise-actions">
+              <button class="solution-toggle" type="button" id="btn-solucion-4" aria-expanded="false" aria-controls="solucion-4" data-label-closed="Mostrar solución" data-label-open="Ocultar solución">
+                <span class="toggle-text">Mostrar solución</span>
+                <span class="toggle-icon" aria-hidden="true"></span>
+              </button>
+              <span class="exercise-hint">Paso a paso y truco</span>
+            </div>
+            <div class="solution-panel" id="solucion-4" role="region" aria-labelledby="btn-solucion-4" hidden>
+              <p class="solution-title">Paso a paso</p>
+              <ol class="solution-steps">
+                <li><strong>Trocea el trabalenguas.</strong> Léelo muy despacio marcando cada TR: Tres / tris-tes / ti-gres / tra-ga-ban / tri-go / en un / tri-gal.</li>
+                <li><strong>Repite sin acelerar.</strong> Dilo 3 veces seguidas a la misma velocidad. Si una palabra se enreda, practícala aislada: TRES, TRISTES, TIGRES, TRAGABAN, TRIGO, TRIGAL.</li>
+                <li><strong>Añade el reto de R fuerte.</strong> «Rosa ríe mientras el perro corre por el cerro». Repítelo 3 veces, primero lento y luego a velocidad natural.</li>
+                <li><strong>Grábate y escucha.</strong> En la última repetición, comprueba si se distingue la vibración y si la velocidad está sacrificando la claridad.</li>
+              </ol>
+              <div class="solution-tip">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-sparkle"></use></svg>
+                <p><strong>Truco:</strong> el clásico de los tigres entrena sobre todo las combinaciones con TR (R suave en trabada). La R fuerte se trabaja de forma directa en el reto de «Rosa… perro… cerro».</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="section-footnote">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>
+          <span>Si notas dolor, tensión en la mandíbula o fatiga, para y descansa. Los ejercicios nunca deben doler.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- 05 Consejos clave -->
+    <section class="section tips" id="consejos" aria-labelledby="tips-title">
+      <div class="container">
+        <header class="section-header">
+          <div class="section-header-main">
+            <p class="eyebrow"><span class="eyebrow-index">05</span> Hábitos que funcionan</p>
+            <h2 id="tips-title">Tres hábitos para que el cambio <em>se quede</em></h2>
+          </div>
+          <p class="section-lead">La terapia no termina cuando cierras esta página. Estos hábitos convierten un ejercicio aislado en una forma nueva de hablar. No necesitas hacerlo todo perfecto: necesitas volver cada día.</p>
+        </header>
+
+        <div class="tips-grid">
+          <article class="tip-card">
+            <div class="tip-top">
+              <span class="tip-icon tip-icon--blue" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-headphones"></use></svg>
+              </span>
+              <span class="tip-num" aria-hidden="true">01</span>
+            </div>
+            <h3>Escucha mucho el sonido</h3>
+            <p>Antes de repetir, entrena el oído. Escucha modelos claros de R fuerte —en una lectura, un audio o en tu logopeda— y fíjate en cómo vibra. Distinguir la R fuerte de la suave y de otros sonidos parecidos, como la L o la D, te ayuda a saber hacia dónde vas.</p>
+            <p class="tip-action">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span>Haz parejas mínimas: pero/perro, caro/carro, coro/corro.</span>
+            </p>
+          </article>
+
+          <article class="tip-card">
+            <div class="tip-top">
+              <span class="tip-icon tip-icon--green" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-mic"></use></svg>
+              </span>
+              <span class="tip-num" aria-hidden="true">02</span>
+            </div>
+            <h3>Grábate para autoevaluarte</h3>
+            <p>Tu voz desde dentro suena distinta que desde fuera. Grabar una frase corta y escucharla después te da distancia para detectar si la R vibra o si se cuela el sonido de siempre. No es para castigarte: anota un logro y un aspecto que quieras pulir.</p>
+            <p class="tip-action">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span>Graba una frase al inicio y otra al final de la semana.</span>
+            </p>
+          </article>
+
+          <article class="tip-card tip-card--featured">
+            <div class="tip-top">
+              <span class="tip-icon tip-icon--teal" aria-hidden="true">
+                <svg class="icon" focusable="false"><use href="#i-clock"></use></svg>
+              </span>
+              <span class="tip-num" aria-hidden="true">03</span>
+            </div>
+            <h3>Practica 15 minutos diarios</h3>
+            <p>La constancia gana a la intensidad. Diez o quince minutos al día consolidan mejor el patrón motor que una sesión maratónica el domingo. Si un día andas justo, cinco minutos también cuentan; lo importante es no perder el contacto con el sonido.</p>
+            <p class="tip-action">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+              <span>Usa el temporizador y divide la sesión en calentamiento, sílabas, palabras y cierre.</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 Temporizador de práctica -->
+    <section class="practice" id="practica" aria-labelledby="practice-title">
+      <div class="container practice-grid">
+        <div class="practice-copy">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-index">06</span> Tu sesión de hoy</p>
+          <h2 id="practice-title">15 minutos. Un sonido. <em>Cero prisas.</em></h2>
+          <p class="practice-lead">No necesitas material especial ni un lugar perfecto. Pulsa iniciar, coge aire y dedica este rato a escucharte. La constancia diaria vale más que una sesión maratónica.</p>
+
+          <ol class="routine" role="list" aria-label="Propuesta de rutina de 15 minutos">
+            <li>
+              <span class="routine-time" aria-hidden="true">2′</span>
+              <div>
+                <strong>Calentamiento</strong>
+                <span>Conciencia de la punta, los alvéolos y el soplo suave.</span>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time" aria-hidden="true">5′</span>
+              <div>
+                <strong>Sílabas puente</strong>
+                <span>TRE, DRA… despacio, en series cortas y sin fuerza.</span>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time" aria-hidden="true">5′</span>
+              <div>
+                <strong>Palabras y frases</strong>
+                <span>Repasa la lista y construye una frase con R fuerte.</span>
+              </div>
+            </li>
+            <li>
+              <span class="routine-time" aria-hidden="true">3′</span>
+              <div>
+                <strong>Cierre</strong>
+                <span>Trabalenguas, grabación y escucha sin juicios.</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="timer-card" id="timer-card">
+          <div class="timer-card-head">
+            <div>
+              <p class="timer-kicker">Temporizador de práctica</p>
+              <h3 class="timer-title">Tu sesión</h3>
+            </div>
+            <div class="timer-presets" role="group" aria-label="Duración de la práctica">
+              <button type="button" class="preset-btn" data-minutes="5" aria-pressed="false" aria-label="5 minutos">5′</button>
+              <button type="button" class="preset-btn" data-minutes="10" aria-pressed="false" aria-label="10 minutos">10′</button>
+              <button type="button" class="preset-btn is-active" data-minutes="15" aria-pressed="true" aria-label="15 minutos">15′</button>
+            </div>
+          </div>
+
+          <div class="timer-dial">
+            <svg class="timer-ring" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="timer-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#7CC3A6"></stop>
+                  <stop offset="100%" stop-color="#5E9EC4"></stop>
+                </linearGradient>
+              </defs>
+              <circle class="timer-ring-track" cx="120" cy="120" r="104"></circle>
+              <circle class="timer-ring-progress" id="timer-progress" cx="120" cy="120" r="104"></circle>
+            </svg>
+            <div class="timer-readout">
+              <span class="timer-status" id="timer-status">Listo para empezar</span>
+              <span class="timer-time" id="timer-display" role="timer" aria-live="off" aria-atomic="true" aria-label="Tiempo restante: 15 minutos">15:00</span>
+              <span class="timer-caption" id="timer-caption">minutos de práctica</span>
+            </div>
+          </div>
+
+          <div class="timer-controls">
+            <button type="button" class="btn btn--primary btn--timer" id="timer-toggle">
+              <svg class="icon" id="timer-toggle-icon" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg>
+              <span class="btn-label">Iniciar práctica</span>
+            </button>
+            <button type="button" class="btn btn--reset btn--icon" id="timer-reset" aria-label="Reiniciar temporizador" title="Reiniciar temporizador">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-reset"></use></svg>
+            </button>
+          </div>
+
+          <p class="timer-message" id="timer-message" role="status" aria-live="polite">Tienes 15 minutos por delante. Pulsa «Iniciar práctica» cuando quieras.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="#inicio" aria-label="Logopedia Práctica, volver al inicio">
+            <svg class="brand-mark" aria-hidden="true" focusable="false"><use href="#i-brand"></use></svg>
+            <span class="brand-text">
+              <span class="brand-name">Logopedia <em>Práctica</em></span>
+              <span class="brand-tagline">Cuaderno de ejercicios</span>
+            </span>
+          </a>
+          <p>Un cuaderno de logopedia para entender cómo hablas y entrenar tu pronunciación con criterio, un ejercicio cada día.</p>
+          <p class="footer-disclaimer">
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-shield"></use></svg>
+            <span>Contenido educativo. No sustituye la valoración, el diagnóstico ni el tratamiento de un logopeda.</span>
+          </p>
+        </div>
+
+        <div class="footer-sources">
+          <p class="eyebrow eyebrow--light">Fuentes consultadas</p>
+          <h2>Contenido basado en</h2>
+          <ul class="source-list" role="list">
+            <li class="source-item">
+              <span class="source-site">Logopeda Barcelona</span>
+              <a href="https://logopeda.barcelona/rotacismo-pronunciar-r/" target="_blank" rel="noopener noreferrer">
+                <span>Rotacismo: qué es y por qué cuesta pronunciar bien la R<span class="sr-only"> (se abre en una nueva pestaña)</span></span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+              <a href="https://logopeda.barcelona/ejercicios-pronunciar-r/" target="_blank" rel="noopener noreferrer">
+                <span>Ejercicios para pronunciar la R en casa para niños y adultos<span class="sr-only"> (se abre en una nueva pestaña)</span></span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+              <a href="https://logopeda.barcelona/diferencias-entre-la-r-suave-y-la-r-fuerte/" target="_blank" rel="noopener noreferrer">
+                <span>Diferencias entre la R suave y la R fuerte<span class="sr-only"> (se abre en una nueva pestaña)</span></span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+            </li>
+            <li class="source-item">
+              <span class="source-site">Edeca Formación</span>
+              <a href="https://edecaformacion.com/rotacismo-ejercicios-para-pronunciar-la-r-correctamente-guia-para-profesionales" target="_blank" rel="noopener noreferrer">
+                <span>Rotacismo: ejercicios para pronunciar la R correctamente [Guía para profesionales]<span class="sr-only"> (se abre en una nueva pestaña)</span></span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+            </li>
+            <li class="source-item">
+              <span class="source-site">Banter Speech &amp; Language <small>· en inglés</small></span>
+              <a href="https://www.banterspeech.com.au/r-sound-errors-free-evidence-based-tips-and-resources-to-reduce-gliding-give-them-a-go" target="_blank" rel="noopener noreferrer">
+                <span>/r/ sound errors: free evidence-based tips and resources to reduce ‘gliding’<span class="sr-only"> (se abre en una nueva pestaña)</span></span>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-external"></use></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Logopedia Práctica · Capítulo 01: la R en adultos</p>
+        <a class="back-top" href="#inicio">
+          Volver arriba
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"></use></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
